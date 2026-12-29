@@ -480,3 +480,24 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+# .NET build files
+**/bin/
+**/obj/
+
+# SQLite databases
+**/*.db
+**/*.db-shm
+**/*.db-wal
+
+# User secrets and environment files
+**/.env
+**/.env.*
+!**/.env.example
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
